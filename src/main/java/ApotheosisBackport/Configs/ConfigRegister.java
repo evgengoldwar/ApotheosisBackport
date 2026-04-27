@@ -1,4 +1,4 @@
-package ModName.Configs;
+package ApotheosisBackport.Configs;
 
 import com.gtnewhorizon.gtnhlib.config.ConfigurationManager;
 import com.typesafe.config.ConfigException;

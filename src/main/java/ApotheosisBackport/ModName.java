@@ -1,4 +1,4 @@
-package ModName;
+package ApotheosisBackport;
 
 import org.apache.logging.log4j.LogManager;
 import org.apache.logging.log4j.Logger;
@@ -13,12 +13,12 @@ import cpw.mods.fml.common.event.FMLServerStartingEvent;
 @Mod(modid = ModName.MODID, version = Tags.VERSION, name = ModName.MODNAME, acceptedMinecraftVersions = "[1.7.10]")
 public class ModName {
 
-    public static final String MODID = "ModName";
+    public static final String MODID = "ApotheosisBackport";
     public static final String COMPACT_MODID = "mn";
-    public static final String MODNAME = "ModName";
+    public static final String MODNAME = "ApotheosisBackport";
     public static final Logger LOG = LogManager.getLogger(MODID);
 
-    @SidedProxy(clientSide = "ModName.ClientProxy", serverSide = "ModName.CommonProxy")
+    @SidedProxy(clientSide = "ApotheosisBackport.ClientProxy", serverSide = "ApotheosisBackport.CommonProxy")
     public static CommonProxy proxy;
 
     @Mod.EventHandler

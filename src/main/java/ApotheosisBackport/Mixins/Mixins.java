@@ -1,4 +1,4 @@
-package ModName.Mixins;
+package ApotheosisBackport.Mixins;
 
 import com.gtnewhorizon.gtnhmixins.builders.IMixins;
 import com.gtnewhorizon.gtnhmixins.builders.MixinBuilder;

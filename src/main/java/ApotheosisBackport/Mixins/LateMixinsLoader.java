@@ -1,4 +1,4 @@
-package ModName.Mixins;
+package ApotheosisBackport.Mixins;
 
 import com.gtnewhorizon.gtnhmixins.ILateMixinLoader;
 import com.gtnewhorizon.gtnhmixins.LateMixin;
@@ -13,7 +13,7 @@ public class LateMixinsLoader implements ILateMixinLoader {
 
     @Override
     public String getMixinConfig() {
-        return "mixins.ModName.late.json";
+        return "mixins.ApotheosisBackport.late.json";
     }
 
     @Nonnull

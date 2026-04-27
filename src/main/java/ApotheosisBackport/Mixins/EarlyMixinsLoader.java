@@ -1,4 +1,4 @@
-package ModName.Mixins;
+package ApotheosisBackport.Mixins;
 
 import com.gtnewhorizon.gtnhmixins.IEarlyMixinLoader;
 import com.gtnewhorizon.gtnhmixins.builders.IMixins;
@@ -36,7 +36,7 @@ public class EarlyMixinsLoader implements IFMLLoadingPlugin, IEarlyMixinLoader {
 
     @Override
     public String getMixinConfig() {
-        return "mixins.ModName.early.json";
+        return "mixins.ApotheosisBackport.early.json";
     }
 
     @Override
